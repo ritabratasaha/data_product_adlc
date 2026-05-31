@@ -38,10 +38,11 @@ seeds:
     +schema: staging
 
 
-
 models:
   sales_data_product:
     staging:
+      +schema: staging
       +materialized: view
     marts:
+      +schema: staing
       +materialized: view
