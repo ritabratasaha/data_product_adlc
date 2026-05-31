@@ -36,6 +36,7 @@ Unique record for each sales_id
 
 - The status of the order cannot be blank or null
 - line_total_usd = (quantity * unit_price_usd) - discount_usd
+- quantity can never be zero
 
 
 ## Create a mart view from this model ?
