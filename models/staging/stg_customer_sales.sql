@@ -39,6 +39,7 @@ final as (
     from source_data
     where 1=1
         and order_status is not null
+        and sales_channel is not null
 
 )
 
